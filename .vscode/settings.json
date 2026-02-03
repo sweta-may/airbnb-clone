@@ -1,0 +1,16 @@
+{
+  "css.lint.vendorPrefix": "ignore",
+  "css.lint.propertyIgnoredDueToDisplay": "ignore",
+  "scss.lint.vendorPrefix": "ignore",
+  "less.lint.vendorPrefix": "ignore",
+  "css.lint.unknownAtRules": "ignore",
+  "scss.lint.unknownAtRules": "ignore",
+  "less.lint.unknownAtRules": "ignore",
+  "files.exclude": {
+    "client/dist": true
+  },
+  "files.associations": {
+    "**/yarn.lock": "plaintext",
+    "*.lock": "plaintext"
+  }
+}
